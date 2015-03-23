@@ -1,4 +1,7 @@
-NadavMor \n
-AviramAlkobi \n
+ * NadavMor
+ *
+ *
+ *
+AviramAlkobi 
 NetanelGabay
 GiliMizrahi
