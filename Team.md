@@ -1,4 +1,4 @@
-<h3>tean members </h3>
+<h3>team members </h3>
 <hr> 
 <p> NadavMor </p> <br>
 <p> AviramAlkobi  </p> <br>
