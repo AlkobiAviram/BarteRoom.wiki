@@ -1,0 +1,1 @@
+this is our home!  BarteRoom is an app for everyone! if you have somthing you need and dont want is first hand for an intial price , you can just open an account with barteroom amd look for what you need. if you find a partner to switch with you are good to go 
