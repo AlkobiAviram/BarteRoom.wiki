@@ -11,10 +11,10 @@
 |6| negotiate for item | user can click "negotiate" on an item he wants to barter   | user must authorize the barter pre to the negtiations in order to avoid spam and non-realistic barters (such as a tv for a gum) |
 <hr\>
 #### 2. Deployment Diagrams 
-![](y.jpg) 
+[](y.jpg) 
 <hr\>
 ### 3. CRC Cards & Class/Object 
-![CRC Cards](a.jpg) 
+[CRC Cards](a.jpg) 
 <br> 
 [ Class/Object Diagrams](a.jpg) 
 <hr\>
