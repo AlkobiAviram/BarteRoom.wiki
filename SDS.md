@@ -38,10 +38,9 @@ There are no non-functional requirements at this stage.
 <hr\>
 ### 8. User Manual 
 [User Manual](https://github.com/itai-m/BudgetBuddy/wiki/User-Manual) 
-<hr\><hr\><hr\>
-
-SDS -BarteRoom Reviews
 <hr\>
+
+### 9. SDS -BarteRoom Reviews
  1. Ploni_1 (Project X) [Review](link)
 <br/>
  2. Ploni_2 (Project X) [Review](link)
