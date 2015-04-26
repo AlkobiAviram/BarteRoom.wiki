@@ -1,6 +1,6 @@
 SDS
 
- [BarteRoom](https://github.com/AlkobiAviram/BarteRoom/wiki/SDS)
+ [BarteRoom Reviews](https://github.com/AlkobiAviram/BarteRoom/wiki/SDS)
 <br/>
  1. Ploni_1 (Project X) [Review](link)
 <br/>
