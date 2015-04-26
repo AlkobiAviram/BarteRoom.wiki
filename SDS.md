@@ -1,6 +1,5 @@
 SDS -BarteRoom Reviews
 <hr\>
-<br/>
  1. Ploni_1 (Project X) [Review](link)
 <br/>
  2. Ploni_2 (Project X) [Review](link)
