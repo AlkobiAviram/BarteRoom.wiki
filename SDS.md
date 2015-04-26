@@ -38,7 +38,7 @@ There are no non-functional requirements at this stage.
 
 ### 8. User Manual 
 [User Manual](https://github.com/itai-m/BudgetBuddy/wiki/User-Manual) 
-
+<hr\><hr\>
 
 SDS -BarteRoom Reviews
 <hr\>
