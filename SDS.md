@@ -1,5 +1,4 @@
-## 1. Capabilities & Risks 
-
+# 1. Capabilities & Risks 
 
 | * | Capabilities  |      Description      | Risks |
 |---| ------------- | ----------------------| ----- |    
@@ -10,7 +9,7 @@
 |5| remove | delete item from account    | make sure item is removed from database completley |    
 |6| negotiate for item | user can click "negotiate" on an item he wants to barter   | user must authorize the barter pre to the negtiations in order to avoid spam and non-realistic barters (such as a tv for a gum) |
 
-## 2. Deployment Diagrams 
+# 2. Deployment Diagrams 
 ![](y.jpg) 
 
 ## 3. CRC Cards & Class/Object 
