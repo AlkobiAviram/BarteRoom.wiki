@@ -1,3 +1,4 @@
+<hr\>
 ### 1. Capabilities & Risks 
 
 | * | Capabilities  |      Description      | Risks |
@@ -39,7 +40,6 @@ There are no non-functional requirements at this stage.
 ### 8. User Manual 
 [User Manual](https://github.com/itai-m/BudgetBuddy/wiki/User-Manual) 
 <hr\>
-
 ### 9. SDS -BarteRoom Reviews
  1. Ploni_1 (Project X) [Review](link)
 <br/>
@@ -50,3 +50,4 @@ There are no non-functional requirements at this stage.
  4. Ploni_4 (Project X) [Review](link)
 <br/>
  5. Ploni_5 (Project X) [Review](link)
+<hr\>
