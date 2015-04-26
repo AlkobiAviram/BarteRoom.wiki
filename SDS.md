@@ -1,11 +1,11 @@
 ## 1. Capabilities & Risks 
 
 
-|  -  | Capabilities  | Description           | Risks |
+|  number  | Capabilities  | Description           | Risks |
 | --- | ------------- | ----------------------| ----- |
       
-| 1 | Login | user login - user has to create an account  | must build solid account authentication  |
-| 2 | Register | before loging in user must register unique id and userID | user trys to create same account more then once or two users try to register the same username or password  | 
+| 1. | Login | user login - user has to create an account  | must build solid account authentication  |
+| 2. | Register | before loging in user must register unique id and userID | user trys to create same account more then once or two users try to register the same username or password  | 
 |3|  | add item to barter account  |  |
 |  4. | View a Budget | In order to get information regarding a budget budgeteer member of.   |  •	No team experience in DataStore ,view budget cause query on data in DataStore.<br> •	No team experience in creating  statistics  analyze. <br>**Solution**: learn and test DataStore and create methods that analyze our data and give statistic results. |       
 |  5. | Edit Entries | In order to edit entries in the budget. Permissions: budgeteer Manager Or Partner            |    •	No team experience in DataStore , Edit Entries cause add data or change exist data in DataStore.<br> **Solution**: learn and test DataStore. |    
