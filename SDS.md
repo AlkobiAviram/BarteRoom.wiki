@@ -11,7 +11,7 @@
 |6| negotiate for item | user can click "negotiate" on an item he wants to barter   | user must authorize the barter pre to the negtiations in order to avoid spam and non-realistic barters (such as a tv for a gum) |
 <hr\>
 #### 2. Deployment Diagrams 
-[Deployment Diagrams](https://www.dropbox.com/s/m0uw6fqs1qanhm9/deployment.doc.odt?dl=0) 
+[Deployment Diagrams](https://www.dropbox.com/s/p6fcj7brw2w5152/deployment.pdf?dl=0) 
 <hr\>
 ### 3. CRC Cards & Class/Object 
 [CRC Cards](a.jpg) 
