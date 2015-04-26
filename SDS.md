@@ -13,17 +13,17 @@
 ![](y.jpg) 
 <hr\>
 ### 3. CRC Cards & Class/Object 
-[CRC Cards]() 
+![CRC Cards](a.jpg) 
 <br> 
-[ Class/Object Diagrams]() 
+[ Class/Object Diagrams](a.jpg) 
 <hr\>
 ### 4. Sequence Diagrams 
-[Possible post-budget creation scenarios]()  
+[Possible post-budget creation scenarios](a.jpg)  
 <br> 
-[Registration or signing in with Google service scenario]() 
+[Registration or signing in with Google service scenario](a.jpg) 
 <hr\>
 ### 5. Persistence 
-[Persistence Diagram]() 
+[Persistence Diagram](a.jpg) 
 <hr\>
 ### 6. Non Functional Requirements
 There are no non-functional requirements at this stage.
