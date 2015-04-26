@@ -1,6 +1,5 @@
-SDS
-
- [BarteRoom Reviews](https://github.com/AlkobiAviram/BarteRoom/wiki/SDS)
+SDS -BarteRoom Reviews
+<hr\>
 <br/>
  1. Ploni_1 (Project X) [Review](link)
 <br/>
