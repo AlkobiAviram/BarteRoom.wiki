@@ -7,7 +7,7 @@
 <h2>Version Control</h2>
 <br>
 <h2>User Manual</h2>
-How to use as an user:
+<h3>How to use as an user:</h3>
 <p>
 -Surf to the website and login to your account.
 <br/>
@@ -42,6 +42,10 @@ Now wait for the other side to respond.
 </p>
 <p>
 -If you wish to to do non of the above ,you can allways manage your items and your wishlist.
+</p>
+<p>
+<h3>How to use as an developer:</h3>
+
 </p>
 <h2>ZFR review</h2>
 <br>
