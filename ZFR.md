@@ -29,10 +29,13 @@ If there is a request,you have two posibilites:
 To do this :
 <br>
 1.search for an item you wish to have.
+<br>
 2.choose one or more of your items to offer for that item,by check them.
+<br>
 3.press the make a reuest buttom.
+<br>
 Now wait for the other side to respond.
-
+<br><br>
 -If you wish to to do non of the above ,you can allways manage your items and your wishlist.
 
 
