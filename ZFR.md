@@ -13,31 +13,33 @@ How to use as an user:
 <br/>
 now you will be at the home page.
 <br/>
+</p>
+<p>
 -Now you be able to go to your private account page.
-<br/>
+</p>
 <p>
 -Look for any requests from other users who wish to trade one of your items.
-the request is made of a request for one of your item and an offer from the sender's items list for your item.<br/>
+the request is made of a request for one of your item and an offer from the sender's items list for your item.</br>
 If there is a request,you have two posibilites:
-<br/>
+</br>
 1.Ignore: if you press that button ,the user who sent the request will get an declain message.
-<br/>
+</br>
 2.Accept: if you press that button ,you and the other user will get each other's contact information.
 </p>
 <p>
 -Also you can make your own requests to other users for any item you wish to own. 
 <br>
 To do this :
-<br>
+</br>
 1.search for an item you wish to have.
-<br>
+</br>
 2.choose one or more of your items to offer for that item,by check them.
-<br>
+</br>
 3.press the make a reuest buttom.
-<br>
+</br>
 Now wait for the other side to respond.
-<br><br>
 </p>
+<p>
 -If you wish to to do non of the above ,you can allways manage your items and your wishlist.
 </p>
 <h2>ZFR review</h2>
