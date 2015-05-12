@@ -7,25 +7,26 @@
 <h2>Version Control</h2>
 <br>
 <h2>User Manual</h2>
-<br><br>
 How to use as an user:
-<br><br>
--Surf to the website and login to your account.now you will be at the home page.
-<br><br>
+<p>
+-Surf to the website and login to your account.
+<br/>
+now you will be at the home page.
+<br/>
 -Now you be able to go to your private account page.
-<br><br>
+<br/>
+<p>
 -Look for any requests from other users who wish to trade one of your items.
-<br>
-the request is made of a request for one of your item and an offer from the sender's items list for your item.<br>
+the request is made of a request for one of your item and an offer from the sender's items list for your item.<br/>
 If there is a request,you have two posibilites:
-<br>
+<br/>
 1.Ignore: if you press that button ,the user who sent the request will get an declain message.
-<br>
+<br/>
 2.Accept: if you press that button ,you and the other user will get each other's contact information.
-<br>
-<br>
+</p>
+<p>
 -Also you can make your own requests to other users for any item you wish to own. 
-<br><br>
+<br>
 To do this :
 <br>
 1.search for an item you wish to have.
@@ -36,10 +37,9 @@ To do this :
 <br>
 Now wait for the other side to respond.
 <br><br>
+</p>
 -If you wish to to do non of the above ,you can allways manage your items and your wishlist.
-
-
-<br>
+</p>
 <h2>ZFR review</h2>
 <br>
 <h2>Prototype</h2>
