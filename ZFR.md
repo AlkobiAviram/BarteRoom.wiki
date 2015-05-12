@@ -7,10 +7,13 @@
 <h2>Version Control</h2>
 <br>
 <h2>User Manual</h2>
+<br><br>
 How to use as an user:
-<br>
+<br><br>
 -Surf to the website and login to your account.now you will be at the home page.
+<br><br>
 -Now you be able to go to your private account page.
+<br><br>
 -Look for any requests from other users who wish to trade one of your items.
 <br>
 the request is made of a request for one of your item and an offer from the sender's items list for your item.<br>
@@ -20,9 +23,11 @@ If there is a request,you have two posibilites:
 <br>
 2.Accept: if you press that button ,you and the other user will get each other's contact information.
 <br>
-
+<br>
 -Also you can make your own requests to other users for any item you wish to own. 
+<br><br>
 To do this :
+<br>
 1.search for an item you wish to have.
 2.choose one or more of your items to offer for that item,by check them.
 3.press the make a reuest buttom.
