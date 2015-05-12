@@ -44,8 +44,8 @@ Now wait for the other side to respond.
 -If you wish to to do non of the above ,you can allways manage your items and your wishlist.
 </p>
 <p>
-<h3>How to use as an developer:</h3>
-
+<h3>Bug report:</h3>
+if you encounter a problem press the report buttom and submit the bug information.
 </p>
 <h2>ZFR review</h2>
 <br>
