@@ -34,7 +34,7 @@ non-functional
 [Risks Management]()
 <hr\>
 ### 8. User Manual 
-[User Manual](https://github.com/itai-m/BudgetBuddy/wiki/User-Manual) 
+[User Manual](https://github.com/AlkobiAviram/BarteRoom/wiki/user-manual) 
 <hr\>
 ### 9. SDS -BarteRoom Reviews
  1. Ploni_1 (Project X) [Review](link)
