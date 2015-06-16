@@ -19,7 +19,7 @@
 [Class/Object Diagrams](https://www.dropbox.com/s/d6ilwpd0szf5neq/CRC%20calass.pdf?dl=0) 
 <hr\>
 ### 4. Sequence Diagrams 
-![](https://www.dropbox.com/s/ttcqxsz1mk1ddc1/Sequence%20Diagrams.png)  
+[Sequence Diagrams](https://www.dropbox.com/s/ttcqxsz1mk1ddc1/Sequence%20Diagrams.png?dl=0)  
 <br>  
 <hr\>
 ### 5. Persistence 
