@@ -14,7 +14,7 @@
 [Deployment Diagrams](https://www.dropbox.com/s/p6fcj7brw2w5152/deployment.pdf?dl=0) 
 <hr\>
 ### 3. CRC Cards & Class/Object 
-![CRC cards](https://www.dropbox.com/s/pi3xyzhylmco9ct/CRC.mdj?dl=0) 
+[CRC cards](https://www.dropbox.com/s/pi3xyzhylmco9ct/CRC.mdj?dl=0) 
 <br> 
 [Class/Object Diagrams](https://www.dropbox.com/s/umde3qkrsj8p208/Class%20Object%20Diagrams.pdf?dl=0) 
 <hr\>
