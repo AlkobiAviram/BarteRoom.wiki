@@ -16,7 +16,7 @@
 ### 3. CRC Cards & Class/Object 
 [CRC cards](https://www.dropbox.com/s/67cvzbgbmwgfaz3/CRC%20cards.pdf?dl=0)
 <br> 
-[Class/Object Diagrams](https://www.dropbox.com/s/umde3qkrsj8p208/Class%20Object%20Diagrams.pdf?dl=0) 
+[Class/Object Diagrams](https://www.dropbox.com/s/d6ilwpd0szf5neq/CRC%20calass.pdf?dl=0) 
 <hr\>
 ### 4. Sequence Diagrams 
 [Possible post-budget creation scenarios]()  
