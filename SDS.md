@@ -29,6 +29,7 @@
 1. a user must be logged in in order to bid / watch list / edit / search
 2. communication between users - massages will be sent between users when taking part in a bid
 3. a trasaction will connect two users and their selected items 
+4. a user will be able to choose more then one item to bid another users item
 <br>
 <hr\>
 ### 7. Risks Management 
