@@ -33,15 +33,11 @@
 <br>
 <hr\>
 ### 7. Risks Management  
-| * | Risk  | risk to project | chance of risk actually accouring | measures taken | action in case of risk|
+| * | Risk  | risk to project | chance of risk actually accouring | measures taken | action in case of risk accouring |
 |---| ----- | ----------------| --------------------------------- |----------------|---------------------- |    
-|1|         |                 |                                   |                |                       |
-|2|  |   |   |  |  | 
-|3|  |   |   |  |  |
-|4|  |   |   |  |  |       
-|5|  |   |   |  |  |    
-|6|  |   |   |  |  |
-accouring 
+|1| a user bid on an non existing item  |  2   |    1     |   user massage system      |     users will communicate via massages to insure that the current item is valid                  |
+|2| invalid user details | 1  | 1  | strict user authentication  | user will be forced to create a valid user account  | 
+|3| user sells fictitious items | 3 | 1  | users can send complaints go admin | admin can block or remove the user |
 <hr\>
 ### 8. User Manual 
 [User Manual](https://github.com/AlkobiAviram/BarteRoom/wiki/user-manual) 
