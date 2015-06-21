@@ -26,7 +26,9 @@
 [Persistence Diagram](https://www.dropbox.com/s/6fd6svozryiphza/Persistence%20Diagram.pdf?dl=0) 
 <hr\>
 ### 6. Non Functional Requirements
-non-functional
+1. a user must be logged in in order to bid / watch list / edit / search
+2. communication between users - massages will be sent between users when taking part in a bid
+3. a trasaction will connect two users and their selected items 
 <br>
 <hr\>
 ### 7. Risks Management 
