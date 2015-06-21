@@ -33,8 +33,8 @@
 <br>
 <hr\>
 ### 7. Risks Management  
-| * | Risk  | risk to project | chance of risk actually accouring | measures taken | action in case of risk accouring |
-|---| ----- | ----------------| --------------------------------- |----------------|--------------------------------------- |    
+| * | Risk  | risk to project | chance of risk actually accouring | measures taken | action in case of risk|
+|---| ----- | ----------------| --------------------------------- |----------------|---------------------- |    
 |1|  |   |   |  |  |
 |2|  |   |   |  |  | 
 |3|  |   |   |  |  |
