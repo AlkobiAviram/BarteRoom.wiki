@@ -5,4 +5,4 @@
 <p> NetanelGabay  </p> <br>
 <p> GiliMizrahi </p> <br>
 
-[Contact](https://gitter.im/AlkobiAviram/BarterRoom)
+[Contact Chat](https://gitter.im/AlkobiAviram/BarterRoom)
