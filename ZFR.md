@@ -1,6 +1,16 @@
 
 <br>
+<hr\>
 <h2>Product Backlog</h2>
+
+| * | Features  |     Priority |     
+|---| ------------- | ----------------------|    
+|1| Login | user login - user has to create an account  |
+|2| Register | before loging in user must register unique id and userID | 
+|3| add  | add item to barter account  | make sure every item in user account is legitimate   |       
+|5| remove | delete item from account    | make sure item is removed from database completley |    
+|6| negotiate for item | user can click "negotiate" on an item he wants to barter   |
+<hr\>
 <br>
 <h2>Version Control</h2>
 <br>
