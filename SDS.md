@@ -34,7 +34,7 @@
 <hr\>
 ### 7. Risks Management  
 
-| * | Risk  |      Description      | Risks |
+| * | Risk  | risk to project | chance of risk actually accouring |
 |---| ------------- | ----------------------| ----- |    
 |1| Login | user login - user has to create an account  | must build solid account authentication  |
 |2| Register | before loging in user must register unique id and userID | user trys to create same account more then once or two users try to register the same username or password  | 
