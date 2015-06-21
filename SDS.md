@@ -32,8 +32,7 @@
 4. a user will be able to choose more then one item to bid another users item
 <br>
 <hr\>
-### 7. Risks Management 
-### 1. Capabilities & Risks 
+### 7. Risks Management  
 
 | * | Capabilities  |      Description      | Risks |
 |---| ------------- | ----------------------| ----- |    
@@ -43,7 +42,6 @@
 |4| edit | edit item to in user account    | "  |       
 |5| remove | delete item from account    | make sure item is removed from database completley |    
 |6| negotiate for item | user can click "negotiate" on an item he wants to barter   | user must authorize the barter pre to the negtiations in order to avoid spam and non-realistic barters (such as a tv for a gum) |
-<hr\>
 <hr\>
 <hr\>
 ### 8. User Manual 
