@@ -35,12 +35,13 @@
 ### 7. Risks Management  
 | * | Risk  | risk to project | chance of risk actually accouring | measures taken | action in case of risk|
 |---| ----- | ----------------| --------------------------------- |----------------|---------------------- |    
-|1|  |   |   |  |  |
+|1|         |                 |                                   |                |                       |
 |2|  |   |   |  |  | 
 |3|  |   |   |  |  |
 |4|  |   |   |  |  |       
 |5|  |   |   |  |  |    
 |6|  |   |   |  |  |
+accouring 
 <hr\>
 ### 8. User Manual 
 [User Manual](https://github.com/AlkobiAviram/BarteRoom/wiki/user-manual) 
