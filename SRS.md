@@ -9,6 +9,6 @@
 <hr\>
 ####  
 
-<h3>SRS :</h3>
+<h3>SRS - Software Requirements Specification </h3>
 [SRS](https://www.dropbox.com/s/a5kbewquw6ax2rx/SRS.pdf?dl=0)
 <hr\>
