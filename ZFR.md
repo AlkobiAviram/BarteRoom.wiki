@@ -59,3 +59,10 @@ if you encounter a problem press the report buttom and submit the bug informatio
 <h2>ZFR review</h2>
 <br>
 <h2>Prototype</h2>
+<br>
+[Home page](https://www.dropbox.com/s/329pl8t9x41wfw4/Prototype.png?dl=0)
+<br>
+[Register & login](https://www.dropbox.com/s/mdkwsgyz6hgp4ky/Register%20%26%20login.png?dl=0)
+<br>
+[search](https://www.dropbox.com/s/oyhmxhbje7bwno8/search.png?dl=0)
+<br>
