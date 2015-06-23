@@ -16,11 +16,19 @@
 <br>
 
 <h3> Technological progress : </h3>
+v1:
+- .net 4.5
+- css3
+- html5
 
-v1 -<br> .net 4.5 <br> css3 <br> html5 <br>
+v2:
+- .net 4.5
+- jquery
+- css3
+- html5
 
-v2 -<br> .net 4.5 <br> jquery <br> css3 <br> html5<br>
-
-v3 -<br> .net 4.5 <br> jquery <br> bootstrap3 <br> 
-</br>
+v3:
+- .net 4.5 
+- jquery 
+- bootstrap3 
 <hr\>
