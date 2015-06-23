@@ -1,3 +1,11 @@
+<h3> Technological progress : </h3>
+
+v1 -<br> .net 4.5 <br> css3 <br> html5 <br>
+
+v2 -<br> .net 4.5 <br> jquery <br> css3 <br> html5<br>
+
+v3 -<br> .net 4.5 <br> jquery <br> bootstrap3 <br> 
+
 <h3>Prototype :</h3>
 <br>
 [Home page](https://www.dropbox.com/s/329pl8t9x41wfw4/Prototype.png?dl=0)
@@ -15,12 +23,6 @@
 [SRS Review](https://www.dropbox.com/s/z5hent6syhovnkl/SRS%20Review.pdf?dl=0)
 <br>
 
-<h3> Technological progress : </h3>
 
-v1 -<br> .net 4.5 <br> css3 <br> html5 <br><br>
-
-v2 -<br> .net 4.5 <br> jquery <br> css3 <br> html5<br><br>
-
-v3 -<br> .net 4.5 <br> jquery <br> bootstrap3 <br> 
 
 <hr\>
