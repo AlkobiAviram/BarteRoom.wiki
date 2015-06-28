@@ -10,7 +10,7 @@ add new item in home page
 
  
 <h3> application layout design </h3>
-0
+
 design photo in home page
 fix bags in upload photo 
 bid - make a bid and open chat between users affter bind 
