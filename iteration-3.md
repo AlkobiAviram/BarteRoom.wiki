@@ -4,8 +4,8 @@ ITERATION 3
 
 <br>added classes 
 <br>added tables: trasaction , massages , connection , images 
-<br>add classes fivorit 
-<br>add new item in home page
+<br>add classes fivorit item
+<br>fix add new item in home page
  
 <h3> application layout design </h3>
 
