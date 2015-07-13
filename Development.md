@@ -2,8 +2,8 @@
 <hr>
 
 <p>
-- MEAN stack javascript framework -
+- .NET 4.5 framework -
 <br>
-front-end : angular , bootstrap , css3 <br>
-back -end : node.js
+front-end : jquery, bootstrap , css3 <br>
+back -end : .NET c#
  </p>
