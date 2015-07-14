@@ -1,7 +1,7 @@
 ##  team work
 ***
 we had some trouble with git at first and got stuck whenever a merge was needed , but after a few tries we got to work when each team member cloned the project and we simply worked on different parts . 
-gili and nati worked mainly on the backend while me and aviram worked the frontend . 
+gili and nati worked mainly on the backend while nadav and aviram worked the frontend . 
 
 ## .NET framework
 ***
